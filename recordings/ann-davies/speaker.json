@@ -1,0 +1,11 @@
+{
+  "id": "ann-davies",
+  "name": "Ann Davies",
+  "sort": 0,
+  "dates": "1912–1975",
+  "school": "bota",
+  "note": "Paul Foster Case's successor at the Builders of the Adytum, where she served as Prolocutor General from his death in 1954 until her own in 1975.",
+  "provenance": "Radio broadcasts and recorded classes. The archive's own catalogue heads itself BOTA ANN DAVIES BROADCAST and was captured from botanz.airtime.pro — the Builders of the Adytum New Zealand station, which still streams them.",
+  "rights": "OPEN. These are BOTA's recordings, not the Fraternity of the Hidden Light's, so FLO's permission does not reach them. That BOTA NZ broadcasts them publicly is a reasonable footing but is not a licence; settle this before publishing.",
+  "transcription": "mlx-whisper large-v3, on device, with a domain glossary. Not read against the audio by a person. See README, 'What a transcript is'."
+}

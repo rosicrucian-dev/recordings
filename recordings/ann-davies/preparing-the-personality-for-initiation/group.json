@@ -1,0 +1,31 @@
+{
+  "id": "preparing-the-personality-for-initiation",
+  "title": "Preparing the Personality for Initiation",
+  "sort": 1,
+  "recordings": [
+    {
+      "slug": "1-how-tarot-perfects-the-intellect",
+      "title": "1. How Tarot Perfects the Intellect",
+      "durationSeconds": 2631,
+      "audioPath": "preparing-the-personality-for-initiation/1-how-tarot-perfects-the-intellect.mp3"
+    },
+    {
+      "slug": "2-tarot-for-strengthening-emotional-control",
+      "title": "2. Tarot for Strengthening Emotional Control",
+      "durationSeconds": 2292,
+      "audioPath": "preparing-the-personality-for-initiation/2-tarot-for-strengthening-emotional-control.mp3"
+    },
+    {
+      "slug": "3-balance-your-mind-and-emotions-through-tarot",
+      "title": "3. Balance your Mind and Emotions through Tarot",
+      "durationSeconds": 2392,
+      "audioPath": "preparing-the-personality-for-initiation/3-balance-your-mind-and-emotions-through-tarot.mp3"
+    },
+    {
+      "slug": "4-the-way-tarot-brings-spiritual-perception",
+      "title": "4. The way Tarot brings Spiritual Perception",
+      "durationSeconds": 3076,
+      "audioPath": "preparing-the-personality-for-initiation/4-the-way-tarot-brings-spiritual-perception.mp3"
+    }
+  ]
+}

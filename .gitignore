@@ -1,0 +1,15 @@
+# The audio is not here. It is staged to R2 and served from the CDN; the
+# manifest's audioPath is the only reference this repository keeps.
+*.mp3
+*.m4a
+*.m4b
+*.wav
+
+# The Whisper masters, the batch pipeline and the glossary are editorial
+# working files, as the books repository treats its scans and OCR. They are
+# irreproducible (Whisper is not deterministic across model versions), so
+# they belong in the GitHub Releases rather than only on one disk.
+editorial/
+
+node_modules/
+.DS_Store

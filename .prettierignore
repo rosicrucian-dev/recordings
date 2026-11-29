@@ -1,0 +1,8 @@
+# The corpus is DATA, not source, and a formatter must not touch it.
+#
+# A transcript's paragraphs are blank-line separated and their COUNT is the
+# join to the timings, so anything that reflows one risks silently breaking
+# the invariant check.mjs exists to protect. A timings file is a flat array
+# of numbers and belongs on one line, not expanded to one number per line
+# across 211 files.
+recordings/
