@@ -1,7 +1,11 @@
 // Build the Jason Lotterhand corpus from his audio and its Whisper masters.
 //
 //   node tools/ingest-lotterhand.mjs --audio <dir> [--masters <dir>] \
-//       [--glossary <file>] [--dry-run]
+//       [--glossary <file>] [--dry-run] [--stage <dir>]
+//
+// --stage writes the R2 upload tree: <dir>/<group>/<slug>.mp3, a symlink to
+// each source file, so the object keys are exactly the audioPaths. Then
+//   rclone copy --copy-links --progress <dir> rosicruciandev:botatoolbox/recordings
 //
 // --dry-run reads only the filenames and prints the manifest it would
 // write, which is how the parse below was settled before any audio was
@@ -26,6 +30,8 @@ import {
   writeFileSync,
   mkdirSync,
   existsSync,
+  rmSync,
+  symlinkSync,
 } from "node:fs";
 import { join, basename } from "node:path";
 import { execFileSync } from "node:child_process";
@@ -62,6 +68,7 @@ const arg = (name, fallback) => {
   return i === -1 ? fallback : process.argv[i + 1];
 };
 const DRY = process.argv.includes("--dry-run");
+const STAGE = arg("stage");
 const AUDIO = arg("audio");
 const MASTERS = arg("masters");
 const GLOSSARY = arg("glossary");
@@ -238,6 +245,16 @@ if (problems.length) {
   console.error(`\n${problems.length} problems:`);
   for (const p of problems) console.error(`  ${p}`);
   process.exit(1);
+}
+if (STAGE) {
+  // Built fresh each time, so a renamed slug cannot leave a stale key behind.
+  rmSync(STAGE, { recursive: true, force: true });
+  for (const g of groups.values())
+    for (const r of g.items) {
+      mkdirSync(join(STAGE, g.id), { recursive: true });
+      symlinkSync(join(AUDIO, r.file), join(STAGE, r.audioPath));
+    }
+  console.log(`\nstaged ${total} files under ${STAGE}`);
 }
 if (DRY) {
   console.log("\n--dry-run: nothing written");
