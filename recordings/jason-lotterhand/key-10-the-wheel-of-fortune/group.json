@@ -1,0 +1,36 @@
+{
+  "id": "key-10-the-wheel-of-fortune",
+  "title": "The Wheel of Fortune",
+  "key": 10,
+  "sort": 10,
+  "recordings": [
+    {
+      "slug": "key-10-the-wheel-of-fortune-1991-11-21",
+      "title": "21 November 1991",
+      "durationSeconds": 431,
+      "audioPath": "key-10-the-wheel-of-fortune/key-10-the-wheel-of-fortune-1991-11-21.mp3",
+      "date": "1991-11-21"
+    },
+    {
+      "slug": "key-10-the-wheel-of-fortune-1990-02-15",
+      "title": "15 February 1990",
+      "durationSeconds": 5302,
+      "audioPath": "key-10-the-wheel-of-fortune/key-10-the-wheel-of-fortune-1990-02-15.mp3",
+      "date": "1990-02-15"
+    },
+    {
+      "slug": "key-10-the-wheel-of-fortune-1989-03-16",
+      "title": "16 March 1989",
+      "durationSeconds": 5777,
+      "audioPath": "key-10-the-wheel-of-fortune/key-10-the-wheel-of-fortune-1989-03-16.mp3",
+      "date": "1989-03-16"
+    },
+    {
+      "slug": "key-10-the-wheel-of-fortune-1991-06-13",
+      "title": "13 June 1991",
+      "durationSeconds": 4424,
+      "audioPath": "key-10-the-wheel-of-fortune/key-10-the-wheel-of-fortune-1991-06-13.mp3",
+      "date": "1991-06-13"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "key-06-the-lovers",
+  "title": "The Lovers",
+  "key": 6,
+  "sort": 6,
+  "recordings": [
+    {
+      "slug": "key-06-the-lovers-1990-01-18",
+      "title": "18 January 1990",
+      "durationSeconds": 5243,
+      "audioPath": "key-06-the-lovers/key-06-the-lovers-1990-01-18.mp3",
+      "date": "1990-01-18"
+    },
+    {
+      "slug": "key-06-the-lovers-1991-10-24",
+      "title": "24 October 1991",
+      "durationSeconds": 5070,
+      "audioPath": "key-06-the-lovers/key-06-the-lovers-1991-10-24.mp3",
+      "date": "1991-10-24"
+    },
+    {
+      "slug": "key-06-the-lovers-1990-12-06",
+      "title": "6 December 1990",
+      "durationSeconds": 5365,
+      "audioPath": "key-06-the-lovers/key-06-the-lovers-1990-12-06.mp3",
+      "date": "1990-12-06"
+    },
+    {
+      "slug": "key-06-the-lovers-1992-04-16",
+      "title": "16 April 1992",
+      "durationSeconds": 5440,
+      "audioPath": "key-06-the-lovers/key-06-the-lovers-1992-04-16.mp3",
+      "date": "1992-04-16"
+    },
+    {
+      "slug": "key-06-the-lovers-1991-05-16",
+      "title": "16 May 1991",
+      "durationSeconds": 5512,
+      "audioPath": "key-06-the-lovers/key-06-the-lovers-1991-05-16.mp3",
+      "date": "1991-05-16"
+    },
+    {
+      "slug": "key-06-the-lovers-1988-09-01",
+      "title": "1 September 1988",
+      "durationSeconds": 5420,
+      "audioPath": "key-06-the-lovers/key-06-the-lovers-1988-09-01.mp3",
+      "date": "1988-09-01"
+    }
+  ]
+}

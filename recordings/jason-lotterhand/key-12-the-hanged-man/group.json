@@ -1,0 +1,29 @@
+{
+  "id": "key-12-the-hanged-man",
+  "title": "The Hanged Man",
+  "key": 12,
+  "sort": 12,
+  "recordings": [
+    {
+      "slug": "key-12-the-hanged-man-1991-12-12",
+      "title": "12 December 1991",
+      "durationSeconds": 5660,
+      "audioPath": "key-12-the-hanged-man/key-12-the-hanged-man-1991-12-12.mp3",
+      "date": "1991-12-12"
+    },
+    {
+      "slug": "key-12-the-hanged-man-1992-05-28",
+      "title": "28 May 1992",
+      "durationSeconds": 5703,
+      "audioPath": "key-12-the-hanged-man/key-12-the-hanged-man-1992-05-28.mp3",
+      "date": "1992-05-28"
+    },
+    {
+      "slug": "key-12-the-hanged-man-1991-06-27",
+      "title": "27 June 1991",
+      "durationSeconds": 5089,
+      "audioPath": "key-12-the-hanged-man/key-12-the-hanged-man-1991-06-27.mp3",
+      "date": "1991-06-27"
+    }
+  ]
+}

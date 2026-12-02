@@ -1,0 +1,29 @@
+{
+  "id": "key-17-the-star",
+  "title": "The Star",
+  "key": 17,
+  "sort": 17,
+  "recordings": [
+    {
+      "slug": "key-17-the-star-1992-01-30",
+      "title": "30 January 1992",
+      "durationSeconds": 5596,
+      "audioPath": "key-17-the-star/key-17-the-star-1992-01-30.mp3",
+      "date": "1992-01-30"
+    },
+    {
+      "slug": "key-17-the-star-1990-04-05",
+      "title": "5 April 1990",
+      "durationSeconds": 5810,
+      "audioPath": "key-17-the-star/key-17-the-star-1990-04-05.mp3",
+      "date": "1990-04-05"
+    },
+    {
+      "slug": "key-17-the-star-1991-08-01",
+      "title": "1 August 1991",
+      "durationSeconds": 5578,
+      "audioPath": "key-17-the-star/key-17-the-star-1991-08-01.mp3",
+      "date": "1991-08-01"
+    }
+  ]
+}

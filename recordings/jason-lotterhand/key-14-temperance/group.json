@@ -1,0 +1,22 @@
+{
+  "id": "key-14-temperance",
+  "title": "Temperance",
+  "key": 14,
+  "sort": 14,
+  "recordings": [
+    {
+      "slug": "key-14-temperance-1992-01-09",
+      "title": "9 January 1992",
+      "durationSeconds": 5738,
+      "audioPath": "key-14-temperance/key-14-temperance-1992-01-09.mp3",
+      "date": "1992-01-09"
+    },
+    {
+      "slug": "key-14-temperance-1991-07-11",
+      "title": "11 July 1991",
+      "durationSeconds": 5498,
+      "audioPath": "key-14-temperance/key-14-temperance-1991-07-11.mp3",
+      "date": "1991-07-11"
+    }
+  ]
+}

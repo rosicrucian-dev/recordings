@@ -1,0 +1,36 @@
+{
+  "id": "key-16-the-tower",
+  "title": "The Tower",
+  "key": 16,
+  "sort": 16,
+  "recordings": [
+    {
+      "slug": "key-16-the-tower-1992-01-23",
+      "title": "23 January 1992",
+      "durationSeconds": 5759,
+      "audioPath": "key-16-the-tower/key-16-the-tower-1992-01-23.mp3",
+      "date": "1992-01-23"
+    },
+    {
+      "slug": "key-16-the-tower-1991-02-21",
+      "title": "21 February 1991",
+      "durationSeconds": 4833,
+      "audioPath": "key-16-the-tower/key-16-the-tower-1991-02-21.mp3",
+      "date": "1991-02-21"
+    },
+    {
+      "slug": "key-16-the-tower-1990-03-29",
+      "title": "29 March 1990",
+      "durationSeconds": 5673,
+      "audioPath": "key-16-the-tower/key-16-the-tower-1990-03-29.mp3",
+      "date": "1990-03-29"
+    },
+    {
+      "slug": "key-16-the-tower-1991-07-25",
+      "title": "25 July 1991",
+      "durationSeconds": 5491,
+      "audioPath": "key-16-the-tower/key-16-the-tower-1991-07-25.mp3",
+      "date": "1991-07-25"
+    }
+  ]
+}

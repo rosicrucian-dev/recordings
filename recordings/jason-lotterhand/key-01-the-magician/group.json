@@ -1,0 +1,36 @@
+{
+  "id": "key-01-the-magician",
+  "title": "The Magician",
+  "key": 1,
+  "sort": 1,
+  "recordings": [
+    {
+      "slug": "key-01-the-magician-1990-10-25",
+      "title": "25 October 1990",
+      "durationSeconds": 4947,
+      "audioPath": "key-01-the-magician/key-01-the-magician-1990-10-25.mp3",
+      "date": "1990-10-25"
+    },
+    {
+      "slug": "key-01-the-magician-1992-03-12",
+      "title": "12 March 1992",
+      "durationSeconds": 4783,
+      "audioPath": "key-01-the-magician/key-01-the-magician-1992-03-12.mp3",
+      "date": "1992-03-12"
+    },
+    {
+      "slug": "key-01-the-magician-1991-04-11",
+      "title": "11 April 1991",
+      "durationSeconds": 5404,
+      "audioPath": "key-01-the-magician/key-01-the-magician-1991-04-11.mp3",
+      "date": "1991-04-11"
+    },
+    {
+      "slug": "key-01-the-magician-1991-09-19",
+      "title": "19 September 1991",
+      "durationSeconds": 7651,
+      "audioPath": "key-01-the-magician/key-01-the-magician-1991-09-19.mp3",
+      "date": "1991-09-19"
+    }
+  ]
+}

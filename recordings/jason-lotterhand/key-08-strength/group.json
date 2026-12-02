@@ -1,0 +1,36 @@
+{
+  "id": "key-08-strength",
+  "title": "Strength",
+  "key": 8,
+  "sort": 8,
+  "recordings": [
+    {
+      "slug": "key-08-strength-1991-11-07",
+      "title": "7 November 1991",
+      "durationSeconds": 5464,
+      "audioPath": "key-08-strength/key-08-strength-1991-11-07.mp3",
+      "date": "1991-11-07"
+    },
+    {
+      "slug": "key-08-strength-1990-12-20",
+      "title": "20 December 1990",
+      "durationSeconds": 5010,
+      "audioPath": "key-08-strength/key-08-strength-1990-12-20.mp3",
+      "date": "1990-12-20"
+    },
+    {
+      "slug": "key-08-strength-1992-04-30",
+      "title": "30 April 1992",
+      "durationSeconds": 5453,
+      "audioPath": "key-08-strength/key-08-strength-1992-04-30.mp3",
+      "date": "1992-04-30"
+    },
+    {
+      "slug": "key-08-strength-1991-05-30",
+      "title": "30 May 1991",
+      "durationSeconds": 5259,
+      "audioPath": "key-08-strength/key-08-strength-1991-05-30.mp3",
+      "date": "1991-05-30"
+    }
+  ]
+}

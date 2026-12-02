@@ -1,0 +1,23 @@
+{
+  "id": "key-21-the-world",
+  "title": "The World",
+  "key": 21,
+  "sort": 21,
+  "recordings": [
+    {
+      "slug": "key-21-the-world-1991-03-28",
+      "title": "28 March 1991",
+      "durationSeconds": 5727,
+      "audioPath": "key-21-the-world/key-21-the-world-1991-03-28.mp3",
+      "date": "1991-03-28"
+    },
+    {
+      "slug": "key-21-the-world-1992-07-30",
+      "title": "30 July 1992",
+      "durationSeconds": 5689,
+      "audioPath": "key-21-the-world/key-21-the-world-1992-07-30.mp3",
+      "date": "1992-07-30",
+      "note": "Final Talk"
+    }
+  ]
+}

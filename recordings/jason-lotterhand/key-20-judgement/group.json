@@ -1,0 +1,15 @@
+{
+  "id": "key-20-judgement",
+  "title": "Judgement",
+  "key": 20,
+  "sort": 20,
+  "recordings": [
+    {
+      "slug": "key-20-judgement-1991-03-21",
+      "title": "21 March 1991",
+      "durationSeconds": 5660,
+      "audioPath": "key-20-judgement/key-20-judgement-1991-03-21.mp3",
+      "date": "1991-03-21"
+    }
+  ]
+}

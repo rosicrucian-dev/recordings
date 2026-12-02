@@ -129,7 +129,7 @@ them.
 **Jason Lotterhand**, a student and friend of Case who began BOTA training
 in 1933 and later served as a Director, though he did not succeed Case.
 From the 1950s he gave Tarot talks every Thursday evening in San Francisco,
-retiring in 1992. 72 lectures, 105 hours, 1987–1992, one to seven for each
+retiring in 1992. 72 lectures, 103 hours, 1987–1992, one to seven for each
 of the twenty-two Keys. Collected as _The Thursday Night Tarot_ (1978) and,
 retitled, _The Spoken Cabala_ (2010, Fraternity of the Hidden Light).
 
