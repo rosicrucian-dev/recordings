@@ -255,22 +255,34 @@ const normalize = buildNormalize(
     : {},
 );
 const OUT = join(import.meta.dirname, "..", "recordings", "jason-lotterhand");
-const duration = (f) =>
-  Math.floor(
-    Number(
-      execFileSync("ffprobe", [
-        "-v",
-        "error",
-        "-show_entries",
-        "format=duration",
-        "-of",
-        "csv=p=0",
-        join(AUDIO, f),
-      ])
-        .toString()
-        .trim(),
-    ),
-  );
+// The length of the audio that is THERE, from its last packet, never the
+// header's `format=duration`: "Key 10 Wheel of Fortune 11-21-91" is a
+// truncated copy whose header still claims the whole class (5,738 s) over
+// 431 s of audio, and the player would draw a scrubber 13 times too long.
+const duration = (f) => {
+  const last = execFileSync(
+    "ffprobe",
+    [
+      "-v",
+      "error",
+      "-select_streams",
+      "a:0",
+      "-show_entries",
+      "packet=pts_time,duration_time",
+      "-of",
+      "csv=p=0",
+      join(AUDIO, f),
+    ],
+    { maxBuffer: 64 * 1024 * 1024 },
+  )
+    .toString()
+    .trim()
+    .split("\n")
+    .at(-1)
+    .split(",")
+    .map(Number);
+  return Math.floor(last[0] + (last[1] || 0));
+};
 
 for (const g of groups.values()) {
   const dir = join(OUT, g.id);
@@ -285,6 +297,7 @@ for (const g of groups.values()) {
     const { md, timings } = publish(
       JSON.parse(readFileSync(master, "utf8")).segments ?? [],
       normalize,
+      { dropNonSpeech: true },
     );
     writeFileSync(join(dir, `${r.slug}.md`), md);
     writeFileSync(

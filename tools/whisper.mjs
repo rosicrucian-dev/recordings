@@ -80,7 +80,22 @@ export function capitalize(text) {
  * seconds — the value that becomes one entry of the .timings.json array,
  * so this function's output length IS the invariant check.mjs asserts.
  */
-export function paragraphsFrom(segments, normalize = (t) => t) {
+export function paragraphsFrom(
+  all,
+  normalize = (t) => t,
+  { dropNonSpeech = false } = {},
+) {
+  // dropNonSpeech: a segment with no letter or digit in it is not speech.
+  // Whisper writes them over what it cannot hear -- "==" and "." -- and in
+  // Jason Lotterhand's classes they run fifty deep (837 of his 88,253
+  // segments). They go BEFORE grouping, so the pause that decides a
+  // paragraph is measured between the words on either side of them.
+  // OFF for Ann Davies: her published corpus was made without it, and with
+  // it 6 of the 211 would change (2 texts, 4 timings), so tools/verify.mjs
+  // runs with it off and still reproduces all 211.
+  const segments = dropNonSpeech
+    ? all.filter((s) => /[\p{L}\p{N}]/u.test(normalize(s.text)))
+    : all;
   const out = [];
   let cur = [];
   let words = 0;
@@ -110,8 +125,8 @@ export function paragraphsFrom(segments, normalize = (t) => t) {
 }
 
 /** The published pair: the transcript body and its timings. */
-export function publish(segments, normalize) {
-  const paras = paragraphsFrom(segments, normalize);
+export function publish(segments, normalize, options) {
+  const paras = paragraphsFrom(segments, normalize, options);
   return {
     md: paras.map((p) => p.text).join("\n\n") + "\n",
     timings: paras.map((p) => p.start),
