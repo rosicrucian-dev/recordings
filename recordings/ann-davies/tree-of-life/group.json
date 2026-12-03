@@ -1,0 +1,67 @@
+{
+  "id": "tree-of-life",
+  "title": "Tree of Life",
+  "sort": 10,
+  "recordings": [
+    {
+      "slug": "1-kether",
+      "title": "1. Kether",
+      "durationSeconds": 1689,
+      "audioPath": "tree-of-life/1-kether.mp3"
+    },
+    {
+      "slug": "2-chokmah",
+      "title": "2. Chokmah",
+      "durationSeconds": 1803,
+      "audioPath": "tree-of-life/2-chokmah.mp3"
+    },
+    {
+      "slug": "3-binah",
+      "title": "3. Binah",
+      "durationSeconds": 1488,
+      "audioPath": "tree-of-life/3-binah.mp3"
+    },
+    {
+      "slug": "4-chesed",
+      "title": "4. Chesed",
+      "durationSeconds": 1597,
+      "audioPath": "tree-of-life/4-chesed.mp3"
+    },
+    {
+      "slug": "5-geburah",
+      "title": "5. Geburah",
+      "durationSeconds": 1803,
+      "audioPath": "tree-of-life/5-geburah.mp3"
+    },
+    {
+      "slug": "6-tiphareth",
+      "title": "6. Tiphareth",
+      "durationSeconds": 1744,
+      "audioPath": "tree-of-life/6-tiphareth.mp3"
+    },
+    {
+      "slug": "7-netzach",
+      "title": "7. Netzach",
+      "durationSeconds": 1709,
+      "audioPath": "tree-of-life/7-netzach.mp3"
+    },
+    {
+      "slug": "8-hod",
+      "title": "8. Hod",
+      "durationSeconds": 1603,
+      "audioPath": "tree-of-life/8-hod.mp3"
+    },
+    {
+      "slug": "9-yesod",
+      "title": "9. Yesod",
+      "durationSeconds": 1627,
+      "audioPath": "tree-of-life/9-yesod.mp3"
+    },
+    {
+      "slug": "10-malkuth",
+      "title": "10. Malkuth",
+      "durationSeconds": 1822,
+      "audioPath": "tree-of-life/10-malkuth.mp3"
+    }
+  ]
+}

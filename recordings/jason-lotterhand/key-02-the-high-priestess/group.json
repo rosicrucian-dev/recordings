@@ -1,0 +1,37 @@
+{
+  "id": "key-02-the-high-priestess",
+  "title": "The High Priestess",
+  "series": "Thursday Night Tarot",
+  "key": 2,
+  "sort": 2,
+  "recordings": [
+    {
+      "slug": "key-02-the-high-priestess-1989-01-19",
+      "title": "19 January 1989",
+      "durationSeconds": 5423,
+      "audioPath": "key-02-the-high-priestess/key-02-the-high-priestess-1989-01-19.mp3",
+      "date": "1989-01-19"
+    },
+    {
+      "slug": "key-02-the-high-priestess-1991-04-18",
+      "title": "18 April 1991",
+      "durationSeconds": 5399,
+      "audioPath": "key-02-the-high-priestess/key-02-the-high-priestess-1991-04-18.mp3",
+      "date": "1991-04-18"
+    },
+    {
+      "slug": "key-02-the-high-priestess-1991-09-26",
+      "title": "26 September 1991",
+      "durationSeconds": 5644,
+      "audioPath": "key-02-the-high-priestess/key-02-the-high-priestess-1991-09-26.mp3",
+      "date": "1991-09-26"
+    },
+    {
+      "slug": "key-02-the-high-priestess-1992-03-19",
+      "title": "19 March 1992",
+      "durationSeconds": 5106,
+      "audioPath": "key-02-the-high-priestess/key-02-the-high-priestess-1992-03-19.mp3",
+      "date": "1992-03-19"
+    }
+  ]
+}

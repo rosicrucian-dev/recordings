@@ -1,0 +1,14 @@
+{
+  "id": "holy-order-of-mans",
+  "title": "Holy Order of MANS",
+  "sort": -1,
+  "recordings": [
+    {
+      "slug": "holy-order-of-mans-tarot-lecture",
+      "title": "A Lecture on the Tarot",
+      "durationSeconds": 4963,
+      "audioPath": "holy-order-of-mans/holy-order-of-mans-tarot-lecture.mp3",
+      "note": "Tape 1207, issued as CDs 205 and 206"
+    }
+  ]
+}

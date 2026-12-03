@@ -1,0 +1,23 @@
+{
+  "id": "key-19-the-sun",
+  "title": "The Sun",
+  "series": "Thursday Night Tarot",
+  "key": 19,
+  "sort": 19,
+  "recordings": [
+    {
+      "slug": "key-19-the-sun-1991-03-14",
+      "title": "14 March 1991",
+      "durationSeconds": 4890,
+      "audioPath": "key-19-the-sun/key-19-the-sun-1991-03-14.mp3",
+      "date": "1991-03-14"
+    },
+    {
+      "slug": "key-19-the-sun-1991-08-22",
+      "title": "22 August 1991",
+      "durationSeconds": 4993,
+      "audioPath": "key-19-the-sun/key-19-the-sun-1991-08-22.mp3",
+      "date": "1991-08-22"
+    }
+  ]
+}

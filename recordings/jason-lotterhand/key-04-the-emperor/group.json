@@ -1,0 +1,29 @@
+{
+  "id": "key-04-the-emperor",
+  "title": "The Emperor",
+  "series": "Thursday Night Tarot",
+  "key": 4,
+  "sort": 4,
+  "recordings": [
+    {
+      "slug": "key-04-the-emperor-1989-02-02",
+      "title": "2 February 1989",
+      "durationSeconds": 5433,
+      "audioPath": "key-04-the-emperor/key-04-the-emperor-1989-02-02.mp3",
+      "date": "1989-02-02"
+    },
+    {
+      "slug": "key-04-the-emperor-1991-05-02",
+      "title": "2 May 1991",
+      "durationSeconds": 5201,
+      "audioPath": "key-04-the-emperor/key-04-the-emperor-1991-05-02.mp3",
+      "date": "1991-05-02"
+    },
+    {
+      "slug": "key-04-the-emperor-undated",
+      "title": "Date unknown",
+      "durationSeconds": 5711,
+      "audioPath": "key-04-the-emperor/key-04-the-emperor-undated.mp3"
+    }
+  ]
+}

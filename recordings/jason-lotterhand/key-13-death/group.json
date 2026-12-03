@@ -1,0 +1,30 @@
+{
+  "id": "key-13-death",
+  "title": "Death",
+  "series": "Thursday Night Tarot",
+  "key": 13,
+  "sort": 13,
+  "recordings": [
+    {
+      "slug": "key-13-death-1991-01-25",
+      "title": "25 January 1991",
+      "durationSeconds": 5301,
+      "audioPath": "key-13-death/key-13-death-1991-01-25.mp3",
+      "date": "1991-01-25"
+    },
+    {
+      "slug": "key-13-death-1991-07-04",
+      "title": "4 July 1991",
+      "durationSeconds": 5284,
+      "audioPath": "key-13-death/key-13-death-1991-07-04.mp3",
+      "date": "1991-07-04"
+    },
+    {
+      "slug": "key-13-death-1991-12-19",
+      "title": "19 December 1991",
+      "durationSeconds": 5559,
+      "audioPath": "key-13-death/key-13-death-1991-12-19.mp3",
+      "date": "1991-12-19"
+    }
+  ]
+}

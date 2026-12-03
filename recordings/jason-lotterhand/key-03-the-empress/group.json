@@ -1,0 +1,37 @@
+{
+  "id": "key-03-the-empress",
+  "title": "The Empress",
+  "series": "Thursday Night Tarot",
+  "key": 3,
+  "sort": 3,
+  "recordings": [
+    {
+      "slug": "key-03-the-empress-1987-09-10",
+      "title": "10 September 1987",
+      "durationSeconds": 5727,
+      "audioPath": "key-03-the-empress/key-03-the-empress-1987-09-10.mp3",
+      "date": "1987-09-10"
+    },
+    {
+      "slug": "key-03-the-empress-1990-11-08",
+      "title": "8 November 1990",
+      "durationSeconds": 5005,
+      "audioPath": "key-03-the-empress/key-03-the-empress-1990-11-08.mp3",
+      "date": "1990-11-08"
+    },
+    {
+      "slug": "key-03-the-empress-1991-04-25",
+      "title": "25 April 1991",
+      "durationSeconds": 5709,
+      "audioPath": "key-03-the-empress/key-03-the-empress-1991-04-25.mp3",
+      "date": "1991-04-25"
+    },
+    {
+      "slug": "key-03-the-empress-1991-10-03",
+      "title": "3 October 1991",
+      "durationSeconds": 3804,
+      "audioPath": "key-03-the-empress/key-03-the-empress-1991-10-03.mp3",
+      "date": "1991-10-03"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "key-07-the-chariot",
+  "title": "The Chariot",
+  "series": "Thursday Night Tarot",
+  "key": 7,
+  "sort": 7,
+  "recordings": [
+    {
+      "slug": "key-07-the-chariot-1988-09-08",
+      "title": "8 September 1988",
+      "durationSeconds": 3877,
+      "audioPath": "key-07-the-chariot/key-07-the-chariot-1988-09-08.mp3",
+      "date": "1988-09-08"
+    },
+    {
+      "slug": "key-07-the-chariot-1991-05-23",
+      "title": "23 May 1991",
+      "durationSeconds": 5264,
+      "audioPath": "key-07-the-chariot/key-07-the-chariot-1991-05-23.mp3",
+      "date": "1991-05-23"
+    },
+    {
+      "slug": "key-07-the-chariot-1992-04-23",
+      "title": "23 April 1992",
+      "durationSeconds": 1574,
+      "audioPath": "key-07-the-chariot/key-07-the-chariot-1992-04-23.mp3",
+      "date": "1992-04-23"
+    }
+  ]
+}

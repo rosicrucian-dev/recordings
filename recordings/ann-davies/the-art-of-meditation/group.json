@@ -1,0 +1,55 @@
+{
+  "id": "the-art-of-meditation",
+  "title": "The Art of Meditation",
+  "sort": 9,
+  "recordings": [
+    {
+      "slug": "mediation-the-secret-of-peace",
+      "title": "Mediation, the Secret of Peace",
+      "durationSeconds": 1660,
+      "audioPath": "the-art-of-meditation/mediation-the-secret-of-peace.mp3"
+    },
+    {
+      "slug": "meditation-in-the-aquarian-age",
+      "title": "Meditation in the Aquarian Age",
+      "durationSeconds": 1645,
+      "audioPath": "the-art-of-meditation/meditation-in-the-aquarian-age.mp3"
+    },
+    {
+      "slug": "meditation-mystical-and-practical",
+      "title": "Meditation, Mystical and Practical",
+      "durationSeconds": 1415,
+      "audioPath": "the-art-of-meditation/meditation-mystical-and-practical.mp3"
+    },
+    {
+      "slug": "meditation-the-guiding-light",
+      "title": "Meditation, the Guiding Light",
+      "durationSeconds": 1623,
+      "audioPath": "the-art-of-meditation/meditation-the-guiding-light.mp3"
+    },
+    {
+      "slug": "the-occult-secret-of-meditation",
+      "title": "The Occult Secret of Meditation",
+      "durationSeconds": 1823,
+      "audioPath": "the-art-of-meditation/the-occult-secret-of-meditation.mp3"
+    },
+    {
+      "slug": "the-western-occult-techniques-of-meditation",
+      "title": "The Western Occult Techniques of Meditation",
+      "durationSeconds": 1787,
+      "audioPath": "the-art-of-meditation/the-western-occult-techniques-of-meditation.mp3"
+    },
+    {
+      "slug": "truth-and-fallacies-about-the-art-of-meditation",
+      "title": "Truth and Fallacies About the Art of Meditation",
+      "durationSeconds": 1722,
+      "audioPath": "the-art-of-meditation/truth-and-fallacies-about-the-art-of-meditation.mp3"
+    },
+    {
+      "slug": "what-is-true-occult-meditation",
+      "title": "What is True Occult Meditation",
+      "durationSeconds": 1659,
+      "audioPath": "the-art-of-meditation/what-is-true-occult-meditation.mp3"
+    }
+  ]
+}

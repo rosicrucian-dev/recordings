@@ -1,0 +1,37 @@
+{
+  "id": "sunday-service-lectures",
+  "title": "Sunday Service Lectures",
+  "sort": 7,
+  "recordings": [
+    {
+      "slug": "how-tarot-awakens-the-power-of-awareness",
+      "title": "How Tarot Awakens the Power of Awareness",
+      "durationSeconds": 2216,
+      "audioPath": "sunday-service-lectures/how-tarot-awakens-the-power-of-awareness.mp3"
+    },
+    {
+      "slug": "how-to-become-an-initiate",
+      "title": "How to Become an Initiate",
+      "durationSeconds": 3414,
+      "audioPath": "sunday-service-lectures/how-to-become-an-initiate.mp3"
+    },
+    {
+      "slug": "reversing-adversity-through-tarot",
+      "title": "Reversing Adversity Through Tarot",
+      "durationSeconds": 2967,
+      "audioPath": "sunday-service-lectures/reversing-adversity-through-tarot.mp3"
+    },
+    {
+      "slug": "the-mystical-capacity-to-love",
+      "title": "The Mystical Capacity to Love",
+      "durationSeconds": 3616,
+      "audioPath": "sunday-service-lectures/the-mystical-capacity-to-love.mp3"
+    },
+    {
+      "slug": "truth-about-the-masters-of-wisdom",
+      "title": "Truth About the Masters of Wisdom",
+      "durationSeconds": 3993,
+      "audioPath": "sunday-service-lectures/truth-about-the-masters-of-wisdom.mp3"
+    }
+  ]
+}

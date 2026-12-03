@@ -1,0 +1,30 @@
+{
+  "id": "key-09-the-hermit",
+  "title": "The Hermit",
+  "series": "Thursday Night Tarot",
+  "key": 9,
+  "sort": 9,
+  "recordings": [
+    {
+      "slug": "key-09-the-hermit-1991-06-06",
+      "title": "6 June 1991",
+      "durationSeconds": 5028,
+      "audioPath": "key-09-the-hermit/key-09-the-hermit-1991-06-06.mp3",
+      "date": "1991-06-06"
+    },
+    {
+      "slug": "key-09-the-hermit-1991-11-14",
+      "title": "14 November 1991",
+      "durationSeconds": 5607,
+      "audioPath": "key-09-the-hermit/key-09-the-hermit-1991-11-14.mp3",
+      "date": "1991-11-14"
+    },
+    {
+      "slug": "key-09-the-hermit-1992-05-07",
+      "title": "7 May 1992",
+      "durationSeconds": 5607,
+      "audioPath": "key-09-the-hermit/key-09-the-hermit-1992-05-07.mp3",
+      "date": "1992-05-07"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "key-15-the-devil",
+  "title": "The Devil",
+  "series": "Thursday Night Tarot",
+  "key": 15,
+  "sort": 15,
+  "recordings": [
+    {
+      "slug": "key-15-the-devil-1991-07-18",
+      "title": "18 July 1991",
+      "durationSeconds": 4689,
+      "audioPath": "key-15-the-devil/key-15-the-devil-1991-07-18.mp3",
+      "date": "1991-07-18"
+    },
+    {
+      "slug": "key-15-the-devil-1992-01-16",
+      "title": "16 January 1992",
+      "durationSeconds": 5508,
+      "audioPath": "key-15-the-devil/key-15-the-devil-1992-01-16.mp3",
+      "date": "1992-01-16"
+    }
+  ]
+}

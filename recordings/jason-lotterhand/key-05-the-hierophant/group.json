@@ -1,0 +1,23 @@
+{
+  "id": "key-05-the-hierophant",
+  "title": "The Hierophant",
+  "series": "Thursday Night Tarot",
+  "key": 5,
+  "sort": 5,
+  "recordings": [
+    {
+      "slug": "key-05-the-hierophant-1990-11-29",
+      "title": "29 November 1990",
+      "durationSeconds": 5234,
+      "audioPath": "key-05-the-hierophant/key-05-the-hierophant-1990-11-29.mp3",
+      "date": "1990-11-29"
+    },
+    {
+      "slug": "key-05-the-hierophant-1991-05-09",
+      "title": "9 May 1991",
+      "durationSeconds": 4903,
+      "audioPath": "key-05-the-hierophant/key-05-the-hierophant-1991-05-09.mp3",
+      "date": "1991-05-09"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "qabalistic-power-of-words",
+  "title": "Qabalistic Power Of Words",
+  "sort": 3,
+  "recordings": [
+    {
+      "slug": "vol-1-track-01",
+      "title": "Vol 1-Track 01",
+      "durationSeconds": 1619,
+      "audioPath": "qabalistic-power-of-words/vol-1-track-01.mp3"
+    },
+    {
+      "slug": "vol-1-track-02",
+      "title": "Vol 1-Track 02",
+      "durationSeconds": 1451,
+      "audioPath": "qabalistic-power-of-words/vol-1-track-02.mp3"
+    },
+    {
+      "slug": "vol-2-track-01",
+      "title": "Vol 2-Track 01",
+      "durationSeconds": 1685,
+      "audioPath": "qabalistic-power-of-words/vol-2-track-01.mp3"
+    },
+    {
+      "slug": "vol-2-track-02",
+      "title": "Vol 2-Track 02",
+      "durationSeconds": 1688,
+      "audioPath": "qabalistic-power-of-words/vol-2-track-02.mp3"
+    },
+    {
+      "slug": "vol-3-track-01",
+      "title": "Vol 3-Track 01",
+      "durationSeconds": 1808,
+      "audioPath": "qabalistic-power-of-words/vol-3-track-01.mp3"
+    },
+    {
+      "slug": "vol-3-track-02",
+      "title": "Vol 3-Track 02",
+      "durationSeconds": 1547,
+      "audioPath": "qabalistic-power-of-words/vol-3-track-02.mp3"
+    },
+    {
+      "slug": "vol-4-track-01",
+      "title": "Vol 4-Track 01",
+      "durationSeconds": 1576,
+      "audioPath": "qabalistic-power-of-words/vol-4-track-01.mp3"
+    },
+    {
+      "slug": "vol-4-track-02",
+      "title": "Vol 4-Track 02",
+      "durationSeconds": 1562,
+      "audioPath": "qabalistic-power-of-words/vol-4-track-02.mp3"
+    },
+    {
+      "slug": "vol-5-track-01",
+      "title": "Vol 5-Track 01",
+      "durationSeconds": 1591,
+      "audioPath": "qabalistic-power-of-words/vol-5-track-01.mp3"
+    },
+    {
+      "slug": "vol-5-track-02",
+      "title": "Vol 5-Track 02",
+      "durationSeconds": 1609,
+      "audioPath": "qabalistic-power-of-words/vol-5-track-02.mp3"
+    }
+  ]
+}

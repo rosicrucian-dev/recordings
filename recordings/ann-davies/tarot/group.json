@@ -1,0 +1,161 @@
+{
+  "id": "tarot",
+  "title": "Tarot",
+  "sort": 8,
+  "recordings": [
+    {
+      "slug": "key-0-the-fool",
+      "title": "Key 0 - The Fool",
+      "durationSeconds": 1680,
+      "audioPath": "tarot/key-0-the-fool.mp3",
+      "key": 0
+    },
+    {
+      "slug": "key-1-the-magician",
+      "title": "Key 1 - The Magician",
+      "durationSeconds": 1163,
+      "audioPath": "tarot/key-1-the-magician.mp3",
+      "key": 1
+    },
+    {
+      "slug": "key-2-the-high-priestess",
+      "title": "Key 2 - The High Priestess",
+      "durationSeconds": 1573,
+      "audioPath": "tarot/key-2-the-high-priestess.mp3",
+      "key": 2
+    },
+    {
+      "slug": "key-3-the-empress",
+      "title": "Key 3 - The Empress",
+      "durationSeconds": 1175,
+      "audioPath": "tarot/key-3-the-empress.mp3",
+      "key": 3
+    },
+    {
+      "slug": "key-4-the-emperor",
+      "title": "Key 4 - The Emperor",
+      "durationSeconds": 1610,
+      "audioPath": "tarot/key-4-the-emperor.mp3",
+      "key": 4
+    },
+    {
+      "slug": "key-5-the-hierophant",
+      "title": "Key 5 - The Hierophant",
+      "durationSeconds": 1683,
+      "audioPath": "tarot/key-5-the-hierophant.mp3",
+      "key": 5
+    },
+    {
+      "slug": "key-6-the-lovers",
+      "title": "Key 6 - The Lovers",
+      "durationSeconds": 1585,
+      "audioPath": "tarot/key-6-the-lovers.mp3",
+      "key": 6
+    },
+    {
+      "slug": "key-7-the-chariot",
+      "title": "Key 7 - The Chariot",
+      "durationSeconds": 1669,
+      "audioPath": "tarot/key-7-the-chariot.mp3",
+      "key": 7
+    },
+    {
+      "slug": "key-8-strength",
+      "title": "Key 8 - Strength",
+      "durationSeconds": 1760,
+      "audioPath": "tarot/key-8-strength.mp3",
+      "key": 8
+    },
+    {
+      "slug": "key-9-the-hermit",
+      "title": "Key 9 - The Hermit",
+      "durationSeconds": 1752,
+      "audioPath": "tarot/key-9-the-hermit.mp3",
+      "key": 9
+    },
+    {
+      "slug": "key-10-the-wheel-of-fortune",
+      "title": "Key 10 - The Wheel Of Fortune",
+      "durationSeconds": 1727,
+      "audioPath": "tarot/key-10-the-wheel-of-fortune.mp3",
+      "key": 10
+    },
+    {
+      "slug": "key-11-justice",
+      "title": "Key 11 - Justice",
+      "durationSeconds": 1656,
+      "audioPath": "tarot/key-11-justice.mp3",
+      "key": 11
+    },
+    {
+      "slug": "key-12-the-hanged-man",
+      "title": "Key 12 - The Hanged Man",
+      "durationSeconds": 1760,
+      "audioPath": "tarot/key-12-the-hanged-man.mp3",
+      "key": 12
+    },
+    {
+      "slug": "key-13-death",
+      "title": "Key 13 - Death",
+      "durationSeconds": 1551,
+      "audioPath": "tarot/key-13-death.mp3",
+      "key": 13
+    },
+    {
+      "slug": "key-14-temperance",
+      "title": "Key 14 - Temperance",
+      "durationSeconds": 1746,
+      "audioPath": "tarot/key-14-temperance.mp3",
+      "key": 14
+    },
+    {
+      "slug": "key-15-the-devil",
+      "title": "Key 15 - The Devil",
+      "durationSeconds": 1642,
+      "audioPath": "tarot/key-15-the-devil.mp3",
+      "key": 15
+    },
+    {
+      "slug": "key-16-the-tower",
+      "title": "Key 16 - The Tower",
+      "durationSeconds": 1606,
+      "audioPath": "tarot/key-16-the-tower.mp3",
+      "key": 16
+    },
+    {
+      "slug": "key-17-the-star",
+      "title": "Key 17 - The Star",
+      "durationSeconds": 1618,
+      "audioPath": "tarot/key-17-the-star.mp3",
+      "key": 17
+    },
+    {
+      "slug": "key-18-the-moon",
+      "title": "Key 18 - The Moon",
+      "durationSeconds": 1750,
+      "audioPath": "tarot/key-18-the-moon.mp3",
+      "key": 18
+    },
+    {
+      "slug": "key-19-the-sun",
+      "title": "Key 19 - The Sun",
+      "durationSeconds": 1554,
+      "audioPath": "tarot/key-19-the-sun.mp3",
+      "key": 19
+    },
+    {
+      "slug": "key-20-judgement",
+      "title": "Key 20 - Judgement",
+      "durationSeconds": 1758,
+      "audioPath": "tarot/key-20-judgement.mp3",
+      "key": 20
+    },
+    {
+      "slug": "key-21-the-world",
+      "title": "Key 21 - The World",
+      "durationSeconds": 1584,
+      "audioPath": "tarot/key-21-the-world.mp3",
+      "key": 21
+    }
+  ]
+}

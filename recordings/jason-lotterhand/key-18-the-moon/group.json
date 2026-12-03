@@ -1,0 +1,30 @@
+{
+  "id": "key-18-the-moon",
+  "title": "The Moon",
+  "series": "Thursday Night Tarot",
+  "key": 18,
+  "sort": 18,
+  "recordings": [
+    {
+      "slug": "key-18-the-moon-1990-09-20",
+      "title": "20 September 1990",
+      "durationSeconds": 5270,
+      "audioPath": "key-18-the-moon/key-18-the-moon-1990-09-20.mp3",
+      "date": "1990-09-20"
+    },
+    {
+      "slug": "key-18-the-moon-1991-08-15",
+      "title": "15 August 1991",
+      "durationSeconds": 4651,
+      "audioPath": "key-18-the-moon/key-18-the-moon-1991-08-15.mp3",
+      "date": "1991-08-15"
+    },
+    {
+      "slug": "key-18-the-moon-1992-02-06",
+      "title": "6 February 1992",
+      "durationSeconds": 2813,
+      "audioPath": "key-18-the-moon/key-18-the-moon-1992-02-06.mp3",
+      "date": "1992-02-06"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "key-00-the-fool",
+  "title": "The Fool",
+  "series": "Thursday Night Tarot",
+  "key": 0,
+  "sort": 0,
+  "recordings": [
+    {
+      "slug": "key-00-the-fool-1987-08-27",
+      "title": "27 August 1987",
+      "durationSeconds": 5631,
+      "audioPath": "key-00-the-fool/key-00-the-fool-1987-08-27.mp3",
+      "date": "1987-08-27"
+    },
+    {
+      "slug": "key-00-the-fool-1989-01-05",
+      "title": "5 January 1989",
+      "durationSeconds": 4524,
+      "audioPath": "key-00-the-fool/key-00-the-fool-1989-01-05.mp3",
+      "date": "1989-01-05"
+    },
+    {
+      "slug": "key-00-the-fool-1991-04-04",
+      "title": "4 April 1991",
+      "durationSeconds": 5134,
+      "audioPath": "key-00-the-fool/key-00-the-fool-1991-04-04.mp3",
+      "date": "1991-04-04"
+    },
+    {
+      "slug": "key-00-the-fool-1991-09-12",
+      "title": "12 September 1991",
+      "durationSeconds": 5550,
+      "audioPath": "key-00-the-fool/key-00-the-fool-1991-09-12.mp3",
+      "date": "1991-09-12"
+    }
+  ]
+}
