@@ -158,7 +158,10 @@ const GROUPS = [
     year: "1988",
     sort: 5,
     recordings: [
-      ["qbltechniques-050888", "1988-05-08", "The Divine Feminine Principle of Condensation and Liberation"],
+      // qbltechniques-050888 is left out: it is this same talk, posted twice
+      // (the same opening and closing words; two Whisper passes agree on
+      // 92% of the words). The menu's "Divine Feminine Principle of
+      // Condensation and Liberation" of 8 May 1988 was never online.
       ["qbltechniques-051588", "1988-05-15", "Healing, Karmic Expression, and How to Approach Death"],
       ["qbltechniques-061088", "1988-06-10", "The Cosmic Sense of Humor of Adepts"],
     ].map(([file, date, title]) => ({ file, date, title, slug: `special-techniques-on-the-qabalistic-path-${date}` })),
@@ -318,7 +321,7 @@ if (!MASTERS) {
 const INVENTED = [
   /Satsang with Mooji/i,
   /land of the free and the home of the brave/i,
-  /\u00a9 ?transcript/i,
+  /\u00a9/, // "\u00a9 transcript Emily Beynon", "\u00a9 BF-WATCH TV 2021"
   /(?:em|me){6,}/i,
   /^\W*front\W*$/i,
   /^\W*the\W*$/i,

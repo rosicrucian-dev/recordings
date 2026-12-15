@@ -185,8 +185,8 @@ of the twenty-two Keys. Collected as _The Thursday Night Tarot_ (1978) and,
 retitled, _The Spoken Cabala_ (2010, Fraternity of the Hidden Light).
 
 **Joseph Nolen** (1917–2004), a student of Ann Davies, who brought him
-into BOTA in 1963. He lectured for the Order until 1991. 62 recordings,
-about 27 hours: the 1979 Qabalistic Meditation Series (eight weekly
+into BOTA in 1963. He lectured for the Order until 1991. 61 recordings,
+about 26 hours: the 1979 Qabalistic Meditation Series (eight weekly
 sessions), his Sunday lecture series of 1983–1990, a lecture in Arnhem in
 1987, and a group of chants and one ritual, kept apart from the lectures
 under the series "Chants and Ritual".

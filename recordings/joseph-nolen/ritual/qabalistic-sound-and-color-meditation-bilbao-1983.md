@@ -56,7 +56,7 @@ The letter Lamed The faithful I am Death of Scorpio, the letter Noon, the Imagin
 
 I am temperance acting through Sagittarius.
 
-© BF-WATCH TV 2021 I am the devil of Capricorn. The letter IE from his eye.
+I am the devil of Capricorn. The letter IE from his eye.
 
 How is it?
 
