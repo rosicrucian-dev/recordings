@@ -97,7 +97,7 @@ const GROUPS = [
     sort: 1,
     recordings: [
       { file: "jn-arn121587-1", date: "1987-12-15", title: "Lecture", slug: "arnhem-1987-12-15-lecture" },
-      { file: "jn-arn121587-2", date: "1987-12-15", title: "Questions and answers", slug: "arnhem-1987-12-15-questions" },
+      { file: "jn-arn121587-2", date: "1987-12-15", title: "Questions and Answers", slug: "arnhem-1987-12-15-questions" },
     ],
   },
   {
