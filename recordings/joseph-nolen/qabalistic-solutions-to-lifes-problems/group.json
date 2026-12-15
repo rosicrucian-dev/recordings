@@ -1,0 +1,23 @@
+{
+  "id": "qabalistic-solutions-to-lifes-problems",
+  "title": "Qabalistic Solutions to Life's Problems",
+  "series": "Qabalah Lecture Series",
+  "year": "1984",
+  "sort": 3,
+  "recordings": [
+    {
+      "slug": "qabalistic-solutions-to-lifes-problems-1984-08-14",
+      "title": "Divine Guidance of the Higher Self, I",
+      "durationSeconds": 1464,
+      "audioPath": "qabalistic-solutions-to-lifes-problems/qabalistic-solutions-to-lifes-problems-1984-08-14.mp3",
+      "date": "1984-08-14"
+    },
+    {
+      "slug": "qabalistic-solutions-to-lifes-problems-1984-09-15",
+      "title": "Divine Guidance of the Higher Self, II",
+      "durationSeconds": 1665,
+      "audioPath": "qabalistic-solutions-to-lifes-problems/qabalistic-solutions-to-lifes-problems-1984-09-15.mp3",
+      "date": "1984-09-15"
+    }
+  ]
+}

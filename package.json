@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Transcripts and timings for the Ann Davies and Jason Lotterhand recordings.",
+  "description": "Transcripts and timings for the Ann Davies, Jason Lotterhand and Joseph Nolen recordings.",
   "scripts": {
     "check": "node check.mjs"
   }

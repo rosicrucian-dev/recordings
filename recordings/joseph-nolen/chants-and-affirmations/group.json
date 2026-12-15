@@ -1,0 +1,75 @@
+{
+  "id": "chants-and-affirmations",
+  "title": "Chants and Affirmations",
+  "series": "Chants and Ritual",
+  "sort": 8,
+  "recordings": [
+    {
+      "slug": "aquarian-doxology-1975",
+      "title": "The Aquarian Doxology",
+      "durationSeconds": 37,
+      "audioPath": "chants-and-affirmations/aquarian-doxology-1975.mp3",
+      "date": "1975",
+      "note": "Words written in Hawaii about 1960, music after he met Ann Davies."
+    },
+    {
+      "slug": "aspiration-1979-10-25",
+      "title": "Aspiration before Qabalistic Work",
+      "durationSeconds": 67,
+      "audioPath": "chants-and-affirmations/aspiration-1979-10-25.mp3",
+      "date": "1979-10-25",
+      "note": "From the Qabalistic Meditation Series, session 1."
+    },
+    {
+      "slug": "affirmations-1979-11-01",
+      "title": "Affirmations before Qabalistic Work and Meditation",
+      "durationSeconds": 82,
+      "audioPath": "chants-and-affirmations/affirmations-1979-11-01.mp3",
+      "date": "1979-11-01",
+      "note": "From the Qabalistic Meditation Series, session 2."
+    },
+    {
+      "slug": "holy-names-1979-11-01",
+      "title": "Chanting the Holy Names",
+      "durationSeconds": 300,
+      "audioPath": "chants-and-affirmations/holy-names-1979-11-01.mp3",
+      "date": "1979-11-01",
+      "note": "With the group, from the Qabalistic Meditation Series, session 2."
+    },
+    {
+      "slug": "pattern-on-the-trestleboard",
+      "title": "The Pattern on the Trestleboard",
+      "durationSeconds": 155,
+      "audioPath": "chants-and-affirmations/pattern-on-the-trestleboard.mp3"
+    },
+    {
+      "slug": "mystery-schools-and-the-higher-self",
+      "title": "Mystery Schools and the Higher Self",
+      "durationSeconds": 67,
+      "audioPath": "chants-and-affirmations/mystery-schools-and-the-higher-self.mp3"
+    },
+    {
+      "slug": "holy-names-key-14-1987-10-01",
+      "title": "Chanting the Holy Names to Key 14",
+      "durationSeconds": 357,
+      "audioPath": "chants-and-affirmations/holy-names-key-14-1987-10-01.mp3",
+      "date": "1987-10-01",
+      "note": "From a guided meditation on Keys 13, 14 and 15."
+    },
+    {
+      "slug": "holy-art-thou-1987-10-01",
+      "title": "The Adoration (Holy Art Thou)",
+      "durationSeconds": 83,
+      "audioPath": "chants-and-affirmations/holy-art-thou-1987-10-01.mp3",
+      "date": "1987-10-01",
+      "note": "From a guided meditation on Keys 13, 14 and 15."
+    },
+    {
+      "slug": "christmas-at-bota-1967",
+      "title": "Christmas Songs at B.O.T.A.",
+      "durationSeconds": 544,
+      "audioPath": "chants-and-affirmations/christmas-at-bota-1967.mp3",
+      "date": "1967"
+    }
+  ]
+}

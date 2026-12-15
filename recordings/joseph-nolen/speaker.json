@@ -1,0 +1,12 @@
+{
+  "id": "joseph-nolen",
+  "name": "Joseph Nolen",
+  "sort": 2,
+  "groupOrder": "sort",
+  "dates": "1917–2004",
+  "school": "bota",
+  "note": "A student of Ann Davies, who brought him into the Builders of the Adytum in 1963. Ordained a BOTA minister in 1972, he lectured for the Order in the United States, Colombia and Europe until he retired in 1991, and wrote the Inner Journey newsletter from 1991 to 1997.",
+  "provenance": "josephnolen.com, the site Barry Ira Geller kept for him from 2005 to 2021, saved from the Wayback Machine in December 2026: the 1979 Qabalistic Meditation Series, his Sunday lecture series of 1983-1990, a 1987 lecture in Arnhem, and his chants. Remastered by Geller from the original tapes. The filenames and the site's menu are the only metadata; tools/ingest-nolen.mjs records where they disagree.",
+  "rights": "OPEN. Barry Ira Geller claims the copyright in the remastered recordings and holds the rights to Nolen's writings from his estate; lectures given for BOTA may also be BOTA's. The site offered them free, which is not a licence. Settle this before publishing.",
+  "transcription": "mlx-whisper large-v3, on device, with a domain glossary, December 2026, from the constant-bitrate files that are served. Not read against the audio by a person. See README, 'What a transcript is'."
+}

@@ -1,0 +1,23 @@
+{
+  "id": "arnhem",
+  "title": "Arnhem",
+  "series": "Workshops in Esoteric Qabalah",
+  "year": "1987",
+  "sort": 1,
+  "recordings": [
+    {
+      "slug": "arnhem-1987-12-15-lecture",
+      "title": "Lecture",
+      "durationSeconds": 3069,
+      "audioPath": "arnhem/arnhem-1987-12-15-lecture.mp3",
+      "date": "1987-12-15"
+    },
+    {
+      "slug": "arnhem-1987-12-15-questions",
+      "title": "Questions and answers",
+      "durationSeconds": 768,
+      "audioPath": "arnhem/arnhem-1987-12-15-questions.mp3",
+      "date": "1987-12-15"
+    }
+  ]
+}

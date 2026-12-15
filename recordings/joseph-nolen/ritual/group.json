@@ -1,0 +1,16 @@
+{
+  "id": "ritual",
+  "title": "Ritual",
+  "series": "Chants and Ritual",
+  "sort": 7,
+  "recordings": [
+    {
+      "slug": "qabalistic-sound-and-color-meditation-bilbao-1983",
+      "title": "Qabalistic Sound and Color Meditation, Bilbao",
+      "durationSeconds": 2542,
+      "audioPath": "ritual/qabalistic-sound-and-color-meditation-bilbao-1983.mp3",
+      "date": "1983",
+      "note": "With a Spanish interpreter."
+    }
+  ]
+}

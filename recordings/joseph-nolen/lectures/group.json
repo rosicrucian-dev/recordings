@@ -1,0 +1,59 @@
+{
+  "id": "lectures",
+  "title": "Single Lectures",
+  "series": "Qabalah Lecture Series",
+  "year": "1983–1990",
+  "sort": 6,
+  "recordings": [
+    {
+      "slug": "lectures-1983-07-24",
+      "title": "Trials and Temptations on the Path",
+      "durationSeconds": 1037,
+      "audioPath": "lectures/lectures-1983-07-24.mp3",
+      "date": "1983-07-24",
+      "note": "His first lecture in a year and a half, after his return from South America."
+    },
+    {
+      "slug": "lectures-1983-08-21",
+      "title": "What Have You Been Taught to Expect?",
+      "durationSeconds": 1469,
+      "audioPath": "lectures/lectures-1983-08-21.mp3",
+      "date": "1983-08-21"
+    },
+    {
+      "slug": "lectures-1987-05-17",
+      "title": "The Transformational Process of the Mystery School",
+      "durationSeconds": 1011,
+      "audioPath": "lectures/lectures-1987-05-17.mp3",
+      "date": "1987-05-17"
+    },
+    {
+      "slug": "lectures-1987-06-07",
+      "title": "Spiritual Linkage to the One Self",
+      "durationSeconds": 1776,
+      "audioPath": "lectures/lectures-1987-06-07.mp3",
+      "date": "1987-06-07"
+    },
+    {
+      "slug": "lectures-1987-07-19",
+      "title": "The Wisdom of the Inner Guide",
+      "durationSeconds": 1448,
+      "audioPath": "lectures/lectures-1987-07-19.mp3",
+      "date": "1987-07-19"
+    },
+    {
+      "slug": "lectures-1989-02-12",
+      "title": "Mysteries of Time and Space",
+      "durationSeconds": 1492,
+      "audioPath": "lectures/lectures-1989-02-12.mp3",
+      "date": "1989-02-12"
+    },
+    {
+      "slug": "lectures-1990-04-29",
+      "title": "The Purpose of the Pairs of Opposites",
+      "durationSeconds": 995,
+      "audioPath": "lectures/lectures-1990-04-29.mp3",
+      "date": "1990-04-29"
+    }
+  ]
+}

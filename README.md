@@ -1,7 +1,7 @@
 # recordings
 
-Transcripts and audio timings for the **Ann Davies** and **Jason
-Lotterhand** recordings. The master, for ../botatoolbox and for
+Transcripts and audio timings for the **Ann Davies**, **Jason
+Lotterhand** and **Joseph Nolen** recordings. The master, for ../botatoolbox and for
 ../hermeticorderofaquarius both: fix a transcript **here**, never in a site
 that reads this repository.
 
@@ -29,6 +29,11 @@ Jason Lotterhand's twenty-two Key groups are all "Thursday Night Tarot".
 It is a label, not a level. A site may list the series as one row and the
 Keys under it, but nothing is addressed by it: a group's id, its
 recordings' slugs and their audio paths are the same with or without it.
+
+A group's `sort` is the repository's order for it. A speaker whose groups
+should be listed in that order says so with `"groupOrder": "sort"` in
+speaker.json (Joseph Nolen's: the workshops, the lectures, then the chants
+and ritual); a site may otherwise list a speaker's groups by title.
 
 **The slug is the identity and must not be changed.** It is the join to the
 audio — `audioPath` is `<group>/<slug>.mp3`, the key the CDN was staged
@@ -110,6 +115,20 @@ from the Holy Order of MANS's tapes that they issued on two CDs: joined
 into one MP3 first, and transcribed from that, so its timings are times
 in the file served. The same tape set's Mother Ruth course is not carried.
 
+`tools/ingest-nolen.mjs` builds the Joseph Nolen corpus from the
+recordings saved from josephnolen.com. Its filenames and the site's menu
+disagree on several dates, so the script carries an explicit table of
+every recording, and its header says which date won and why. `--prepare`
+re-encodes each source to CBR into the upload tree first, and Whisper
+transcribes those files, so its timings are times in the file served.
+
+```sh
+node tools/ingest-nolen.mjs --audio <sounds dir> --dry-run
+node tools/ingest-nolen.mjs --audio <sounds dir> --prepare
+sh editorial/joseph-nolen/transcribe.sh
+node tools/ingest-nolen.mjs --audio <sounds dir> --masters editorial/joseph-nolen/masters --glossary editorial/joseph-nolen/glossary.json
+```
+
 ## Where the audio is
 
 In R2, served from `cdn.botatoolbox.org/recordings/<group>/<slug>.mp3`. It
@@ -151,7 +170,7 @@ are not reproducible** — Whisper is not deterministic across model versions
 GitHub Release assets, the mechanism the books repository uses for its
 PDFs.
 
-## The two speakers
+## The speakers
 
 **Ann Davies** (1912–1975), Paul Foster Case's successor at the Builders of
 the Adytum. 211 recordings, 168 hours — radio broadcasts and recorded
@@ -165,5 +184,12 @@ retiring in 1992. 72 lectures, 103 hours, 1987–1992, one to seven for each
 of the twenty-two Keys. Collected as _The Thursday Night Tarot_ (1978) and,
 retitled, _The Spoken Cabala_ (2010, Fraternity of the Hidden Light).
 
+**Joseph Nolen** (1917–2004), a student of Ann Davies, who brought him
+into BOTA in 1963. He lectured for the Order until 1991. 62 recordings,
+about 27 hours: the 1979 Qabalistic Meditation Series (eight weekly
+sessions), his Sunday lecture series of 1983–1990, a lecture in Arnhem in
+1987, and a group of chants and one ritual, kept apart from the lectures
+under the series "Chants and Ritual".
+
 **Each speaker's `rights` field is the record, and they are not on the same
-footing.** Read it before publishing either.
+footing.** Read it before publishing any of them.
